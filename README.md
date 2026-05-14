@@ -1,2 +1,2 @@
 # apnacollege.demol
-this is my first git reposiratory
+This is my first git reposiratory
